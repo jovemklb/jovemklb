@@ -10,7 +10,7 @@
 
 ## 🚀 Perfil Profissional
 
-Desenvolvedor em formação com foco em **Engenharia de Software** e **Infraestrutura de T.I.** Minha atuação une a lógica de desenvolvimento de sistemas com a visão estratégica de gestão de ambientes tecnológicos. Trabalho para garantir que o software não apenas funcione, mas que seja sustentado por uma infraestrutura robusta, segura e performática.
+Desenvolvedor em formação, movido pelo aprendizado contínuo e pela vontade de dominar novas tecnologias. O meu objetivo é me formar e especializar em **Desenvolvimento Mobile** e **Infraestrutura de T.I.** A minha visão une a lógica de criação de sistemas com a gestão estratégica de ambientes tecnológicos, trabalhando para garantir que o software não apenas entregue a melhor experiência, mas que seja sustentado por uma base focada em **segurança, escalabilidade e alta performance**.
 
 ---
 
@@ -18,21 +18,21 @@ Desenvolvedor em formação com foco em **Engenharia de Software** e **Infraestr
 
 | Domínio | Stack & Ferramentas |
 | :--- | :--- |
-| **Desenvolvimento** | <img src="https://skillicons.dev/icons?i=flutter,kotlin,java,js,ts" height="35" /> |
+| **Desenvolvimento** | <img src="https://skillicons.dev/icons?i=flutter,kotlin,java,python,html,css,ts" height="35" /> |
 | **Infra & Cloud** | <img src="https://skillicons.dev/icons?i=azure,firebase,supabase" height="35" /> |
 | **Ambientes & SO** | <img src="https://skillicons.dev/icons?i=linux,windows,docker" height="35" /> |
-| **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,vscode" height="35" /> |
+| **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,vscode,androidstudio" height="35" /> |
 
 ---
 
 ## ⚡ Foco de Pesquisa & Desenvolvimento
 
-Estou em um processo constante de aprimoramento técnico. Atualmente, dedico minha rotina a:
+Estou num processo constante de aprimoramento técnico. Atualmente, dedico a minha rotina a:
 
-* **Desenvolvimento Mobile:** Construção de aplicações modernas com **Kotlin** e **Flutter**.
-* **Infraestrutura Cloud:** Implementação e gerenciamento de recursos em nuvem (**Azure**) e serviços backend como **Firebase/Supabase**.
-* **Fundamentos Web:** Aperfeiçoamento em **HTML/CSS** e arquitetura de rede.
-* **Linux & Automação:** Exploração de ambientes **Linux** para otimização de servidores e fluxos de trabalho.
+* **Desenvolvimento Mobile:** Construção de aplicações modernas com **Kotlin**, **Flutter** e suporte do **Android Studio**.
+* **Infraestrutura Cloud:** Implementação e gestão de recursos em nuvem (**Azure**) e serviços backend como **Firebase/Supabase**.
+* **Desenvolvimento Web:** Especialização em **HTML5**, **CSS3** e **TypeScript** para criação de interfaces estruturadas e escaláveis.
+* **Linguagens e Automação:** Exploração de **Python** para automação e ambientes **Linux** para otimização de servidores.
 * **Mentalidade:** Compromisso diário com a evolução técnica e a busca por soluções que otimizem a performance de sistemas.
 
 ---
